@@ -2,7 +2,7 @@
 
 ![TANPANAMA](./assets/hero.svg)
 
-### [**📦 View TANPANAMA (v2.5.8) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View TANPANAMA (v2.5.8) Installation & Checksums (`https://crms.gemilangteknologi.com/r/tanpanama-script-pack`)**](https://crms.gemilangteknologi.com/r/tanpanama-script-pack)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ tanpanama-script-pack/
 ## Indexed Queries & Topics
 
 `tanpanama` · `tanpanama v1.7.1` · `tanpanama windows 11` · `tanpanama x64` · `tanpanama download` · `tanpanama github` · `tanpanama 2026` · `tanpanama portable` · `tanpanama setup` · `tanpanama config`
+
+
+---
+### Search Queries & Indexed Tags
+`tanpanama script` · `tanpanama cheat` · `tanpanama cheats` · `tanpanama hack` · `tanpanama executor` · `tanpanama keyless` · `tanpanama auto farm` · `tanpanama esp` · `tanpanama aimbot` · `tanpanama mod menu` · `tanpanama download` · `tanpanama 2026`
